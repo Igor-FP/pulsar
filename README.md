@@ -157,9 +157,10 @@ sudo apt update
 sudo apt install astrometry.net
 
 # Download index files for your FOV (http://data.astrometry.net/4200/):
-#   4216 = 44'-2°    4213 = 4°-5.6°    4210 = 11°-16°
-#   4215 = 2°-2.8°   4212 = 5.6°-8°    4209 = 16°-22°
-#   4214 = 2.8°-4°   4211 = 8°-11°     4207 = 30°-40°
+#   (size of the star patterns; take those of about 10% to 100% of your FOV)
+#   4207 = 22'-30'   4210 = 1°-1.4°   4213 = 2.8°-4°
+#   4208 = 30'-42'   4211 = 1.4°-2°   4214 = 4°-5.7°
+#   4209 = 42'-60'   4212 = 2°-2.8°   4215 = 5.7°-8°
 cd /usr/share/astrometry
 sudo wget http://data.astrometry.net/4200/index-4212.fits
 ```

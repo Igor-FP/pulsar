@@ -1022,21 +1022,22 @@ sudo apt install astrometry.net
 
 # 3. Download index files (choose based on your field of view):
 #    http://data.astrometry.net/4200/
-#    Files index-42XX.fits — number determines FOV range:
-#      4219 = 00-10'     (narrow field, small sensor / long focal length)
-#      4218 = 10-22'
-#      4217 = 22-44'
-#      4216 = 44'-2°
-#      4215 = 2°-2.8°
-#      4214 = 2.8°-4°
-#      4213 = 4°-5.6°
-#      4212 = 5.6°-8°    (typical full-frame + medium focal length)
-#      4211 = 8°-11°
-#      4210 = 11°-16°
-#      4209 = 16°-22°    (wide-angle lenses)
-#      4208 = 22°-30'
-#      4207 = 30°-40°    (ultra wide-angle)
-#    Download those covering your telescope/lens FOV.
+#    Files index-42XX.fits — number determines the size of the star patterns:
+#      4200-4206 = 2'-22'   (narrow field, small sensor / long focal length)
+#      4207 = 22'-30'    (4200 to 4207 are split into several files each)
+#      4208 = 30'-42'
+#      4209 = 42'-60'
+#      4210 = 1°-1.4°
+#      4211 = 1.4°-2°
+#      4212 = 2°-2.8°
+#      4213 = 2.8°-4°
+#      4214 = 4°-5.7°
+#      4215 = 5.7°-8°
+#      4216 = 8°-11°
+#      4217 = 11°-17°
+#      4218 = 17°-23°
+#      4219 = 23°-33°   (ultra wide-angle)
+#    Download those between about 10% and 100% of your telescope/lens FOV.
 
 # Example downloads:
 cd /usr/share/astrometry
